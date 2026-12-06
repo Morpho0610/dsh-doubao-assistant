@@ -1,4 +1,4 @@
-# dsh-doubao-login
+# dsh-doubao-assistant
 
 豆包助手:在 DSH 设置页扫码登录 doubao.com,并用 `doubao_image` / `doubao_video` 调用豆包生成图片和视频。
 
@@ -15,16 +15,16 @@
 
 ```bash
 # 从 GitHub 装进某个 profile(Web 一般是 web)
-dsh plugin --profile web add github:Morpho0610/dsh-doubao-login
+dsh plugin --profile web add github:Morpho0610/dsh-doubao-assistant
 ```
 
 建议锁定提交:
 
 ```bash
-dsh plugin --profile web add github:Morpho0610/dsh-doubao-login#<commit-sha>
+dsh plugin --profile web add github:Morpho0610/dsh-doubao-assistant#<commit-sha>
 ```
 
-也可以放成本地目录(`/opt/dsh-plugins/dsh-doubao-login`),再在 **Plugins → Add plugin** 选该目录,或由 agent 调 `plugin_manager` 的 `install_bundle`。
+也可以放成本地目录(`/opt/dsh-plugins/dsh-doubao-assistant`),再在 **Plugins → Add plugin** 选该目录,或由 agent 调 `plugin_manager` 的 `install_bundle`。
 
 装完**刷新页面**才能看到设置页的「豆包」;Host 侧工具重启后可用。
 
