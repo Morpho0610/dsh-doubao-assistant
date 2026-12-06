@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Doubao login",
+    "description": "Sign in to doubao.com by QR code in Settings; the login state stays on this machine for image and video generation.",
+    "detail": "docs/DETAIL.md"
+  }
+}

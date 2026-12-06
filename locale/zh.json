@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "豆包登录",
+    "description": "在设置页扫码登录 doubao.com,登录态保存在本机,供图片和视频生成复用。",
+    "detail": "docs/DETAIL.md"
+  }
+}

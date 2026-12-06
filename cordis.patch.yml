@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-doubao-login
+      name: '@local/dsh-doubao-login'
