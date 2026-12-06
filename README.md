@@ -1,10 +1,11 @@
 # dsh-doubao-assistant
 
-豆包助手:在 DSH 设置页扫码登录 doubao.com,并用 `doubao_image` / `doubao_video` 调用豆包生成图片和视频。
+豆包助手:在 DSH 设置页扫码登录 doubao.com,提供对话、图片与视频生成能力。
 
 ## 功能
 
-- **设置页登录**:设置 →「豆包」→ 扫码登录。Host 侧开一个无头 Chromium 打开豆包登录面板,捕获官方 `get_qrcode` 二维码回传;手机抖音/豆包 App 扫码确认后,浏览器自行完成换登录态,cookie 导出到 `data/cookies.json`,随后自动关闭浏览器。
+- **设置页登录**:设置 →「豆包助手」→ 扫码登录。Host 侧开一个无头 Chromium 打开豆包登录面板,捕获官方 `get_qrcode` 二维码回传;手机抖音/豆包 App 扫码确认后,浏览器自行完成换登录态,cookie 导出到 `data/cookies.json`,随后自动关闭浏览器。
+- **工具 `doubao_chat`**:通用对话(写作、翻译、总结、问答、代码),可选 `deepThink`。
 - **工具 `doubao_image`**:生成 2048×2048 图片(Seedream),中文长描述理解好,支持多轮微调。
 - **工具 `doubao_video`**:生成视频(Seedance),异步约 5-15 分钟;工具内部先提交参数确认,再轮询会话页直到拿到 `download_url`。
 - **退出登录**:清掉本地 cookie。
