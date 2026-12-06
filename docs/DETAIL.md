@@ -1,4 +1,4 @@
-# 豆包登录
+# 豆包助手
 
 在 DSH 的**设置**页扫码登录 doubao.com,把登录态保存在本机,并注册 `doubao_image` / `doubao_video` 两个生成工具。
 

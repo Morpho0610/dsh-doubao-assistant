@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Doubao login",
-    "description": "Sign in to doubao.com by QR code in Settings; the login state stays on this machine for image and video generation.",
+    "title": "Doubao assistant",
+    "description": "Sign in to doubao.com in Settings; provides Doubao chat, image and video generation on this machine.",
     "detail": "docs/DETAIL.md"
   }
 }

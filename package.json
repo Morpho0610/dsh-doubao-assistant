@@ -1,6 +1,6 @@
 {
-  "name": "@local/dsh-doubao-login",
-  "version": "1.0.0",
+  "name": "@local/dsh-doubao-assistant",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "exports": {
@@ -33,7 +33,7 @@
   "peerDependencies": {
     "@deepseek-ai/dsh-tools": "*"
   },
-  "description": "豆包(doubao.com)扫码登录与图片/视频生成:设置页扫码,工具 doubao_image / doubao_video",
+  "description": "豆包助手:扫码登录 doubao.com,提供对话、图片与视频生成能力",
   "engines": {
     "dsh": ">=0.2.2-rc.5"
   }

@@ -1,6 +1,6 @@
 # dsh-doubao-login
 
-在 DSH 设置页扫码登录 doubao.com,并用 `doubao_image` / `doubao_video` 两个工具调用豆包生成图片和视频。
+豆包助手:在 DSH 设置页扫码登录 doubao.com,并用 `doubao_image` / `doubao_video` 调用豆包生成图片和视频。
 
 ## 功能
 

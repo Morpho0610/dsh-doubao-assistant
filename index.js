@@ -392,7 +392,32 @@ export function apply(ctx) {
           throw new Error('视频生成超时(15 分钟),会话 id:' + conv.convId)
         },
       }))
-      return () => { d1(); d2() }
+      const d3 = tctx.tools.register(defineTool({
+        name: 'doubao_chat',
+        description: '用豆包(doubao.com)对话:写作、翻译、总结、问答、代码等通用文本任务。适合需要中文表达、长文写作或多轮润色的场景;纯文本任务也可以用当前模型,豆包的优势在中文语感和写作风格。需要已登录豆包。',
+        parameters: {
+          prompt: { type: 'string', required: true, description: '发给豆包的内容' },
+          deepThink: { type: 'boolean', description: '是否要求豆包深度思考(默认否),适合推理类问题' },
+        },
+        output: {
+          schema: {
+            type: 'object', additionalProperties: false,
+            properties: {
+              text: { type: 'string', required: true, description: '豆包的回复文本' },
+            },
+          },
+          render: (_a, v) => [{ type: 'text', text: v.text.slice(0, 4000) }],
+        },
+        presentCall: () => ({ card: 'generic', title: '豆包对话', kind: 'other', rawInput: {} }),
+        async execute(args, exec) {
+          const text = (args.deepThink ? '深度思考:' : '') + args.prompt
+          const r = await completion(text, {}, 0, exec.signal)
+          if (r.error) throw new Error('豆包对话失败:' + JSON.stringify(r.error).slice(0, 300))
+          if (!r.text) throw new Error('豆包没有返回文本')
+          return { text: r.text }
+        },
+      }))
+      return () => { d1(); d2(); d3() }
     })
   })
 

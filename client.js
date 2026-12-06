@@ -1,6 +1,6 @@
 /** 豆包登录 —— Client 半侧:注册到「设置」页的独立 section。 */
 window.__ModuleLoader__.load({
-  id: '@local/dsh-doubao-login',
+  id: '@local/dsh-doubao-assistant',
   factory(require) {
     const React = require('react')
     const h = React.createElement
@@ -106,7 +106,7 @@ window.__ModuleLoader__.load({
 
       if (account === null && !qr) {
         return h('div', { style: box },
-          h('div', { style: title }, '豆包账号'),
+          h('div', { style: title }, '豆包助手'),
           h('div', { style: desc }, '扫码登录后,本机即可复用 doubao.com 的登录态生成图片 / 视频。'),
           h('button', { style: btn, onClick: startLogin }, '扫码登录'),
           error ? h('div', { style: { ...desc, color: 'var(--dsw-alias-state-error-primary, #d33)' } }, error) : null)
@@ -125,7 +125,7 @@ window.__ModuleLoader__.load({
       }
 
       return h('div', { style: box },
-        h('div', { style: title }, '豆包账号'),
+        h('div', { style: title }, '豆包助手'),
         h('div', { style: { display: 'flex', alignItems: 'center', gap: 12 } },
           account.avatar ? h('img', {
             src: account.avatar, width: 44, height: 44, alt: '',
@@ -146,7 +146,7 @@ window.__ModuleLoader__.load({
           name: 'settings.section',
           id: 'doubao',
           order: 50,
-          label: () => '豆包',
+          label: () => '豆包助手',
         }, DoubaoSection))
       },
     }
